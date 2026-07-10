@@ -73,3 +73,6 @@ langfuse                    # Live production monitoring, tracing & user feedbac
 
 # --- EMBEDDINGS (SENTENCE TRANSFORMERS) ---
 sentence-transformers       # Local 
+langchain_google_genai
+
+langchain-google-vertexai
